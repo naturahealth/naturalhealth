@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NaturaHealth – Sleep Pack</title>
+  <meta name="description" content="Sleep Pack – naturalne wsparcie spokojnego snu: magnez, glicyna, ashwagandha." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a; /* slate-900 */
+      --card:#111827; /* gray-900 */
+      --text:#e5e7eb; /* gray-200 */
+      --muted:#94a3b8; /* slate-400 */
+      --brand:#22c55e; /* green-500 */
+      --accent:#1f2937; /* gray-800 */
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial; background:linear-gradient(180deg,#0b1226 0%, #0f172a 35%, #111827 100%); color:var(--text);}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.3px}
+    .logo .leaf{width:22px;height:22px;background:var(--brand);border-radius:6px;transform:rotate(-8deg);position:relative}
+    .logo .leaf:after{content:"";position:absolute;inset:4px 6px 4px 10px;background:#d1fae5;border-radius:100px 60px 100px 60px/80px 120px 80px 120px;opacity:.7}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;padding:56px 0 32px}
+    .hero h1{font-size:42px;line-height:1.1;margin:0 0 12px}
+    .hero p{color:var(--muted);font-size:18px;margin:0 0 24px}
+    .card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px}
+    .cta{display:inline-flex;align-items:center;gap:10px;background:var(--brand);color:#052e16;border:none;border-radius:12px;padding:14px 18px;font-weight:800;font-size:16px;text-decoration:none}
+    .cta:hover{filter:brightness(1.05)}
+    .note{display:block;margin-top:10px;color:var(--muted);font-size:13px}
+
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px 0}
+    .feature{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:16px;padding:18px}
+    .feature h3{margin:4px 0 6px;font-size:18px}
+    .feature p{margin:0;color:var(--muted);font-size:14px}
+
+    .testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:10px 0 32px}
+    blockquote{margin:0;padding:16px 18px;background:rgba(255,255,255,.03);border-left:4px solid var(--brand);border-radius:12px}
+    blockquote p{margin:0 0 8px}
+    blockquote cite{color:var(--muted);font-style:normal;font-size:13px}
+
+    .teaser{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px;border-radius:16px;background:linear-gradient(180deg,rgba(34,197,94,.12),rgba(34,197,94,.05));border:1px solid rgba(34,197,94,.25)}
+    .teaser strong{font-size:18px}
+
+    footer{padding:32px 0;color:var(--muted);font-size:13px}
+    .grid-1{grid-template-columns:1fr}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .features{grid-template-columns:1fr}
+      .testimonials{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo" aria-label="NaturaHealth logo">
+        <span class="leaf" aria-hidden="true"></span>
+        <span>NaturaHealth</span>
+      </div>
+      <nav>
+        <a href="#dlaczego">Dlaczego?</a>
+        <a href="#sklad">Skład</a>
+        <a href="#zapis">Zapis</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Sleep Pack – naturalne wsparcie spokojnego snu 🌙</h1>
+        <p>Trzy składniki, które razem działają synergicznie: <strong>magnez (bisglicynian)</strong>, <strong>glicyna</strong> i <strong>ashwagandha</strong>. Pomagają szybciej zasnąć, spać głębiej i budzić się wypoczętym.</p>
+        <a class="cta" href="#zapis">Notify Me</a>
+        <small class="note">Zapisz się na listę wczesnego dostępu – powiadomimy Cię przy starcie sprzedaży.</small>
+      </div>
+      <div class="card" role="img" aria-label="Wizualizacja produktu">
+        <h3 style="margin-top:4px">Wizualizacja produktu</h3>
+        <p class="note">Tu wstawisz mockup butelek lub paczki Sleep Pack (np. z Canvy). Na start może być to blok informacyjny.</p>
+        <ul>
+          <li>Miesięczna kuracja</li>
+          <li>Naturalne składniki</li>
+          <li>Bez uczucia „zamulenia” rano</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="dlaczego">
+      <div class="features">
+        <div class="feature">
+          <h3>🌙 Magnez (bisglicynian)</h3>
+          <p>Wspiera relaks mięśni i układ nerwowy. Forma o wysokiej biodostępności.</p>
+        </div>
+        <div class="feature">
+          <h3>😌 Glicyna</h3>
+          <p>Aminokwas, który może skracać czas zasypiania i wspierać sen głęboki.</p>
+        </div>
+        <div class="feature">
+          <h3>🌿 Ashwagandha</h3>
+          <p>Adaptogen pomagający obniżyć poziom stresu i napięcia przed snem.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="testimonials">
+        <blockquote>
+          <p>„Budziłem się o 4:00, teraz śpię do budzika. Naturalnie, bez melatoniny.”</p>
+          <cite>— Piotr, test użytkownika</cite>
+        </blockquote>
+        <blockquote>
+          <p>„Rano zero „kaca” po tabletkach nasennych. Lepsza jakość snu.”</p>
+          <cite>— Uczestnik testów</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="teaser" id="sklad">
+      <strong>Planowana cena startowa: £19.99 / 30 dni</strong>
+      <span style="color:var(--muted)">Dla pierwszych 50 osób – specjalna oferta pre-launch.</span>
+    </section>
+
+    <section id="zapis" style="margin-top:26px">
+      <div class="card">
+        <h3 style="margin-top:6px">Zapisz się na wczesny dostęp</h3>
+        <p class="note">Kliknij przycisk poniżej – formularz otworzy się w nowej karcie. Zajmuje 10 sekund.</p>
+        <a class="cta" href="https://forms.gle/TWOJ-FORMULARZ" target="_blank" rel="noopener">Get Early Access</a>
+        <small class="note">Podmień link na swój Google Form lub Mailchimp signup.</small>
+      </div>
+    </section>
+
+    <footer>
+      <div>NaturaHealth © <span id="year"></span>. Pre‑launch test page. Produkt jeszcze niedostępny.</div>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
